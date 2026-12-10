@@ -188,4 +188,4 @@ Through this project, I practised:
 
 Sachin Sharma
 
-GitHub: [Your GitHub Profile]([YOUR_GITHUB_PROFILE_UR](https://github.com/sachin-120))
+GitHub:https://github.com/sachin-120
